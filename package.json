@@ -1,0 +1,20 @@
+{
+  "name": "knewvim",
+  "displayName": "KnewVim",
+  "description": "Keybindings to make your life simple",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Keymaps"
+  ],
+  "contributes": {
+    "keybindings": [
+      {
+        "key": "ctrl+.",
+        "command": "workbench.action.showCommands"
+      }
+    ]
+  }
+}
